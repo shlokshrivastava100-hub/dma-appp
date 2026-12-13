@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Deepak Memorial Academy</string>
+    <string name="title_activity_main">Deepak Memorial Academy</string>
+    <string name="package_name">in.deepakmemorial.academy</string>
+    <string name="custom_url_scheme">in.deepakmemorial.academy</string>
+</resources>

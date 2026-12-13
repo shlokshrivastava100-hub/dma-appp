@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Red strip behind the status bar, app background everywhere else. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><solid android:color="@color/appBackground"/></shape></item>
+    <item android:gravity="top" android:height="64dp"><shape android:shape="rectangle"><solid android:color="@color/colorPrimary"/></shape></item>
+</layer-list>
