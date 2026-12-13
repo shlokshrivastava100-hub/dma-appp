@@ -1,0 +1,10 @@
+{
+  "appId": "in.deepakmemorial.academy",
+  "appName": "Deepak Memorial Academy",
+  "webDir": "www",
+  "backgroundColor": "#FBF9F6",
+  "android": {
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}
